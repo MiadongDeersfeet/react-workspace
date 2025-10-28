@@ -1,0 +1,86 @@
+
+
+#wrap {
+    border: 1px solid red;
+    box-sizing: border-box;
+    width: 1400px;
+    height: 1200px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+nav {
+    flex: 0.1;
+    display: flex;
+    border: 1px solid rgb(192, 248, 79);
+    border-radius: 10px;
+    padding-right: 2%;
+    background-color: rgb(192, 248, 79);
+}
+
+main {
+    flex: 7;
+}
+
+footer {
+    flex: 2; 
+}
+
+/* 헤드 영역 */
+#logo {
+   
+    flex: 2;
+}
+
+#navbar {
+ 
+    flex: 7;
+
+    padding-top: 2%;
+    
+}
+
+#space {
+    
+    flex: 1;
+    
+    padding-top: 2%;
+}
+
+#menu {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+
+li {
+    list-style: none;
+    
+}
+
+li > a {
+    color: black;
+    font-size: 20px;
+    font-weight: 900;
+}
+
+/* 로고 */
+
+#logo {
+    padding-top: 1%;
+}
+
+/* 스페이스 */
+#space > a {
+    color: black;
+}
+
+/* 네브바 */
+#menu li a:hover {
+    transform: scale(1.05);
+}
+
+
