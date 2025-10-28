@@ -47,6 +47,8 @@ const MemberInfo = (props) => {
 };
 
 const TestComponent = props => {
+    // Pure하지 않게 props값을 변경하려고 하면 ~~ 꽥 ~~
+    // props.num = props.num + 1; 읽기전용이라는 뜻
     return (
         <>
             프롭스값 + 2 : <div>{props + 2}</div>
