@@ -6,7 +6,10 @@ import SelectBoard from './components/Chapter01/SelectBoard';
 import Fusion from "./components/modules/Fusion";
 import { Routes, Route } from 'react-router-dom';
 import Nav1 from './components/common/nav/Nav1';
-
+import Chapter03_Input from './components/Chapter03/Chapter03_Input';
+import Foods from './components/Busan/Foods';
+import Detail from './components/Busan/Detail/Detail';
+import Comments from './components/Busan/Comment/Comments';
 /* const el = React.createElement('p', null, 'Hello React World!'); */
 
 function App() {
@@ -16,7 +19,7 @@ function App() {
       {false && <Fusion /> && <Chapter01 /> && <SelectBoard /> && <HeaderYk />}
       
       
-      <Chapter02 />
+      {/* <Chapter02 /> */}
       <Nav1 />
       
       <Routes>
@@ -25,6 +28,9 @@ function App() {
         <Route path="/01" element={<Chapter01 />} />
         <Route path="/02" element={<Chapter02 />} />
         <Route path="/03" element={<Chapter03 />} />
+        <Route path="/input" element={<Chapter03_Input />} />
+        <Route path="/foods" element={<Foods />} />
+        <Route path="/foods/:id" element={<Detail />} />
         <Route path="/*" element={<h1>존재하지 않는 페이지입니다.</h1>} />
       </Routes>
    </>

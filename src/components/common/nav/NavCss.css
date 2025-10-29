@@ -1,0 +1,15 @@
+#nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+#nav a {
+    border: 3px solid yellowgreen;
+    border-radius: 5px;
+    background-color: yellowgreen;
+    color: black;
+    font-weight: 900;
+    font-size: 30px;
+    
+}

@@ -14,10 +14,11 @@
 */
 
 import { useState } from "react";
+import Chapter03_2 from "./Chapter03_2";
 
 const Chapter03 = () => {
    // let count = 0;
-   [count, setCount] = useState(0); // <-- 얘가 훅
+   const [count, setCount] = useState(0); // <-- 얘가 훅
    // useState호출 시 배열이 반환됨 : 요소는 두개
    // [인자값으로 전달한 값이 대입되어있는 변수, 변수를 조작할 수 있는 setter]
    // ☆★☆★나는 컴포넌트 내부에서 값을 사용할 때 무조건 state라는 것을 이용해야한다.☆★☆★ <= 정 어려우면 무조건 각인해놓으세요.....
@@ -38,6 +39,7 @@ const Chapter03 = () => {
     //     console.log(c);
 
     const onClickButton = () => {
+
      //   count += 1;
      //  console.log(count);
         setCount((count) => count + 1);
@@ -68,7 +70,9 @@ const Chapter03 = () => {
             <br />
             <h3>{count}</h3>
             <button onClick={onClickButton}>나 클릭하면 숫자 증가함</button>
+            <hr />
 
+            <Chapter03_2 />
         </>
 
 
