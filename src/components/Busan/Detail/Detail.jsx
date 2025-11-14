@@ -35,7 +35,7 @@ const Detail = () => {
         }
 
         /*이런저런 유효성 검사를 끝냈다면*/
-        axios.post(`http://localhost/spring/api/comments`, {
+        axios.post(`http://localhost/api/comments`, {
             foodNo : id,
             content: content,
         }).then((result) => {
@@ -47,7 +47,7 @@ const Detail = () => {
     };
 
     useEffect(() => {
-     axios.get(`http://localhost/spring/api/busan/detail/${id}`).then((result) => {
+     axios.get(`http://localhost/api/busan/detail/${id}`).then((result) => {
         //console.log(result);
         const response = result.data.getFoodKr.item[0];
         //console.log(response);
